@@ -43,8 +43,9 @@
 #'   "tcmars".
 #' @param is_included_basis A logical vector indicating whether or not each
 #'   basis function is included in the LASSO problem.
-#' @references Ki, D. and Guntuboyina, A. (2025+). Totally Concave Regression.
-#'   Available at \url{https://arxiv.org/abs/2501.04360}.
+#' @references Ki, D. and Guntuboyina, A. (2026). Totally concave regression.
+#'   \emph{Journal of the American Statistical Association}, \strong{121}(555),
+#'   2203-2214.
 #' @references Ki, D., Fang, B., and Guntuboyina, A. (2024). MARS via LASSO.
 #'   \emph{Annals of Statistics}, \strong{52}(3), 1102-1126.
 #' @references Fang, B., Guntuboyina, A., and Sen, B. (2021). Multivariate

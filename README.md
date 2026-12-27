@@ -18,7 +18,7 @@ be thought of not only as a multivariate generalization of locally
 adaptive regression splines but also as second-order Hardy—Krause
 variation denoising. Totally concave regression is a multivariate
 extension of univariate concave regression based on total concavity
-(see, e.g., Gal (2008)), proposed in Ki and Guntuboyina (2025+).
+(see, e.g., Gal (2008)), proposed in Ki and Guntuboyina (2026).
 
 regmdc mainly consists of the following two generic functions:
 
@@ -30,7 +30,7 @@ solving the corresponding constrained LASSO problem. For details on the
 LASSO problem of each estimation method, see, for example, Section 3 of
 Fang et al. (2021) (for entirely monotonic regression and Hardy—Krause
 variation denoising), Section 2 of Ki et al. (2024) (for MARS via
-LASSO), and Section 3 of Ki and Guntuboyina (2025+) (for totally concave
+LASSO), and Section 4 of Ki and Guntuboyina (2026) (for totally concave
 regression).
 
 Given the model obtained from `regmdc()`, `predict()` provides
@@ -215,8 +215,9 @@ predict(tcmars_model, X_pred)
 
 ## References
 
-\[1\] Ki, D. and Guntuboyina, A. (2025+). Totally Concave Regression.
-Available at <https://arxiv.org/abs/2501.04360>.
+\[1\] Ki, D. and Guntuboyina, A. (2026). Totally concave regression.
+*Journal of the American Statistical Association*, **121**(555),
+2203-2214.
 
 \[2\] Ki, D., Fang, B., and Guntuboyina, A. (2024). MARS via LASSO.
 *Annals of Statistics*, **52**(3), 1102-1126.

@@ -17,14 +17,15 @@ Description: A collection of functions for fitting nonparametric regression
     splines but also as second-order Hardy—Krause variation denoising. Totally 
     concave regression is a multivariate extension of univariate concave 
     regression based on total concavity (see, e.g., Gal (2008)), proposed in Ki
-    and Guntuboyina (2025+).
-URL: https://arxiv.org/abs/2111.11694, 
+    and Guntuboyina (2026).
+URL: https://projecteuclid.org/journals/annals-of-statistics/volume-52/issue-3/MARS-via-LASSO/10.1214/24-AOS2384.full,
+    https://www.tandfonline.com/doi/full/10.1080/01621459.2026.2620145, 
     https://projecteuclid.org/journals/annals-of-statistics/volume-49/issue-2/Multivariate-extensions-of-isotonic-regression-and-total-variation-denoising-via/10.1214/20-AOS1977.short,
     https://link.springer.com/book/10.1007/978-0-8176-4703-2
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.2.3
+RoxygenNote: 7.3.2
 Imports:
     Matrix,
     Rmosek
