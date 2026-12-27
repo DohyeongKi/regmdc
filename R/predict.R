@@ -9,13 +9,13 @@
 #'   an individual data point at which prediction will be made.
 #' @references Ki, D. and Guntuboyina, A. (2026). Totally concave regression.
 #'   \emph{Journal of the American Statistical Association}, \strong{121}(555),
-#'   2203-2214.
+#'   2203–2214.
 #' @references Ki, D., Fang, B., and Guntuboyina, A. (2024). MARS via LASSO.
-#'   \emph{Annals of Statistics}, \strong{52}(3), 1102-1126.
+#'   \emph{Annals of Statistics}, \strong{52}(3), 1102–1126.
 #' @references Fang, B., Guntuboyina, A., and Sen, B. (2021). Multivariate
 #'   extensions of isotonic regression and total variation denoising via entire
-#'   monotonicity and Hardy—Krause variation. \emph{Annals of Statistics},
-#'   \strong{49}(2), 769-792.
+#'   monotonicity and Hardy–Krause variation. \emph{Annals of Statistics},
+#'   \strong{49}(2), 769–792.
 #' @seealso \code{\link{regmdc}}, which produces nonparametric regression models
 #'   with mixed derivative constraints fit to data.
 #' @examples

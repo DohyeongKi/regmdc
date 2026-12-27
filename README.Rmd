@@ -19,13 +19,13 @@ knitr::opts_chunk$set(
 
 regmdc is an R package for fitting nonparametric regression models with mixed 
 derivative constraints. Available estimation methods are entirely monotonic 
-regression, Hardy—Krause variation denoising, totally concave regression, MARS 
+regression, Hardy--Krause variation denoising, totally concave regression, MARS 
 via LASSO, and their generalizations. Entirely monotonic regression and 
-Hardy—Krause variation denoising are multivariate generalizations of isotonic 
+Hardy--Krause variation denoising are multivariate generalizations of isotonic 
 regression and total variation denoising, introduced in Fang et al. (2021). MARS
 via LASSO is a LASSO variant of the usual MARS method, introduced in Ki et al.
 (2024). It can be thought of not only as a multivariate generalization of 
-locally adaptive regression splines but also as second-order Hardy—Krause 
+locally adaptive regression splines but also as second-order Hardy--Krause 
 variation denoising. Totally concave regression is a multivariate extension of
 univariate concave regression based on total concavity (see, e.g., Gal (2008)), 
 proposed in Ki and Guntuboyina (2026). 
@@ -38,7 +38,7 @@ regmdc mainly consists of the following two generic functions:
 Given an estimation method, `regmdc()` builds the model fit to data, by solving 
 the corresponding constrained LASSO problem. For details on the LASSO problem of
 each estimation method, see, for example, Section 3 of Fang et al. (2021) (for 
-entirely monotonic regression and Hardy—Krause variation denoising), Section 2 
+entirely monotonic regression and Hardy--Krause variation denoising), Section 2 
 of Ki et al. (2024) (for MARS via LASSO), and Section 4 of Ki and Guntuboyina
 (2026) (for totally concave regression).
 
@@ -72,8 +72,8 @@ document of each function in the package for more details.
 library(regmdc)
 ################################################################################ 
 # (1) Entirely monotonic regression    
-# (2) Hardy—Krause variation denoising 
-# (3) Generalization of entirely monotonic regression and Hardy—Krause variation denoising 
+# (2) Hardy–Krause variation denoising 
+# (3) Generalization of entirely monotonic regression and Hardy–Krause variation denoising 
 ################################################################################
 fstar <- function(x) {(
   (x[1] - 0.25 >= 0) + (x[2] - 0.25 >= 0) 
@@ -99,7 +99,7 @@ em_model <- regmdc(X_design, y, s = 2L, method = "em", is_lattice = TRUE)
 #                    increasing_covariates = c("VarA", "VarB"),
 #                    decreasing_covariates = c("VarC"))
 
-# Build a Hardy-Krause variation denoising model
+# Build a Hardy–Krause variation denoising model
 # hk_model <- regmdc(X_design, y, s = 2L, method = "hk", V = 3.0)
 # hk_model <- regmdc(X_design, y, s = 2L, method = "hk", V = 3.0, is_scaled = TRUE)
 hk_model <- regmdc(X_design, y, s = 2L, method = "hk", V = 3.0, is_lattice = TRUE)
@@ -226,14 +226,14 @@ predict(tcmars_model, X_pred)
 ## References
 
 [1] Ki, D. and Guntuboyina, A. (2026). Totally concave regression. 
-*Journal of the American Statistical Association*, **121**(555), 2203-2214.
+*Journal of the American Statistical Association*, **121**(555), 2203--2214.
 
 [2] Ki, D., Fang, B., and Guntuboyina, A. (2024). MARS via LASSO. 
-*Annals of Statistics*, **52**(3), 1102-1126. 
+*Annals of Statistics*, **52**(3), 1102--1126. 
 
 [3] Fang, B., Guntuboyina, A., and Sen, B. (2021). Multivariate extensions of 
 isotonic regression and total variation denoising via entire monotonicity and 
-Hardy—Krause variation. *Annals of Statistics*, **49**(2), 769-792.
+Hardy--Krause variation. *Annals of Statistics*, **49**(2), 769--792.
 
 [4] Gal, S. G. (2008). *Shape-Preserving Approximation by Real and Complex Polynomials*. 
 Birkhäuser, Boston.

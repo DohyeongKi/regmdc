@@ -2,11 +2,11 @@
 #'
 #' Given an estimation method, this function builds a model by solving the
 #' corresponding constrained LASSO problem. Available estimation methods are
-#' entirely monotonic regression ("em"), Hardy—Krause variation denoising ("hk"),
+#' entirely monotonic regression ("em"), Hardy–Krause variation denoising ("hk"),
 #' their generalization ("emhk"), totally concave regression ("tc"), MARS via
 #' LASSO ("mars"), and their generalization ("tcmars"). For details about the
 #' corresponding LASSO problems, see, for example, Section 3 of Fang et al.
-#' (2021) (for entirely monotonic regression and Hardy—Krause variation
+#' (2021) (for entirely monotonic regression and Hardy–Krause variation
 #' denoising), Section 2 of Ki et al. (2024) (for MARS via LASSO), and Section 4
 #' of Ki and Guntuboyina (2026) (for totally concave regression).
 #'
@@ -53,7 +53,7 @@
 #' You can also set `is_lattice` as `TRUE` even when the design is not a lattice.
 #' If `is_lattice` is `TRUE`, the model is fitted in a faster way; whereas if it
 #' is `FALSE`, the model is fitted in a memory-efficient way. Currently,
-#' `is_lattice` can be used for entirely monotonic regression, Hardy—Krause
+#' `is_lattice` can be used for entirely monotonic regression, Hardy–Krause
 #' variation denoising, and their generalization.
 #'
 #' The approximate method is used if `number_of_bins` is not `NULL`. Currently,
@@ -95,10 +95,10 @@
 #' complement of `extra_linear_covariates`. If both of them are not `NULL`, their
 #' union must include all covariates except those in `extra_linear_covariates`.
 #'
-#' In the generalization of entirely monotonic regression and Hardy—Krause
+#' In the generalization of entirely monotonic regression and Hardy–Krause
 #' variation denoising (resp. the generalization of totally concave regression
 #' and MARS via LASSO), you can also have covariates whose variation is
-#' constrained as in Hardy—Krause variation denoising (resp. MARS via LASSO).
+#' constrained as in Hardy–Krause variation denoising (resp. MARS via LASSO).
 #' You can specify those covariates using `variation_constrained_covariates`. If
 #' `variation_constrained_covariates` is `NULL`, it is automatically set as the
 #' whole set of covariates. If `variation_constrained_covariates` is not `NULL`,
@@ -119,13 +119,13 @@
 #'
 #' @references Ki, D. and Guntuboyina, A. (2026). Totally concave regression.
 #'   \emph{Journal of the American Statistical Association}, \strong{121}(555),
-#'   2203-2214.
+#'   2203–2214.
 #' @references Ki, D., Fang, B., and Guntuboyina, A. (2024). MARS via LASSO.
-#'   \emph{Annals of Statistics}, \strong{52}(3), 1102-1126.
+#'   \emph{Annals of Statistics}, \strong{52}(3), 1102–1126.
 #' @references Fang, B., Guntuboyina, A., and Sen, B. (2021). Multivariate
 #'   extensions of isotonic regression and total variation denoising via entire
-#'   monotonicity and Hardy—Krause variation. \emph{Annals of Statistics},
-#'   \strong{49}(2), 769-792.
+#'   monotonicity and Hardy–Krause variation. \emph{Annals of Statistics},
+#'   \strong{49}(2), 769–792.
 #' @examples
 #' fstar <- function(x) {(
 #'   (x[1] - 0.25 >= 0) + (x[2] - 0.25 >= 0)
